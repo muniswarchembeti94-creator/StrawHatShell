@@ -1,0 +1,5 @@
+[config]
+
+[templates.quickshell]
+input_path = "template.json"
+output_path = "../wallpaper-theme.json"

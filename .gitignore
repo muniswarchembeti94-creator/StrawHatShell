@@ -1,0 +1,36 @@
+# Git internals
+.git/
+
+# Local backups
+.backups/
+backups/
+wallpaper-backup-*/
+
+# Temporary file backups
+*.bak
+*.bak-*
+*.before-*
+*.removed-backup
+*.blue-backup
+*.left-backup
+*.backup
+*.backup-*
+*.tar.gz
+theme.log
+.wall-sig
+.kilo/
+pinned-wallpapers.json
+wallpaper-backup-*/
+wallpaper/backup-*/
+
+# Local secrets and private overrides
+# The PAM policy files are safe configuration (no credentials) and are required
+# by the active lock screen and the pinned upstream source tree.
+.env
+.env.*
+*.token
+*.secret
+
+# Logs
+*.log
+*.bak2

@@ -1,0 +1,4 @@
+module ZenoWidgets
+Glyph 1.0 Glyph.qml
+LauncherView 1.0 LauncherView.qml
+PowerView 1.0 PowerView.qml

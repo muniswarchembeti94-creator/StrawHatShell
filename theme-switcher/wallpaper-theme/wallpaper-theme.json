@@ -1,0 +1,17 @@
+{
+  "name": "Wallpaper",
+  "family": "Dynamic",
+  "bgBase": "#121316",
+  "bgSurface": "#1e2022",
+  "bgHover": "#292a2d",
+  "bgSelected": "#333537",
+  "bgBorder": "#43474e",
+  "textPrimary": "#e3e2e5",
+  "textSecondary": "#c3c7cf",
+  "textMuted": "#8d9198",
+  "accentPrimary": "#a8c9f2",
+  "accentCyan": "#e5b8e7",
+  "accentGreen": "#bbc7d9",
+  "accentOrange": "#a8c9f2",
+  "accentRed": "#ffb4ab"
+}

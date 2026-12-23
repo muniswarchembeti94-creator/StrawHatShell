@@ -1,0 +1,1215 @@
+{
+  "repository": "https://github.com/mohamedmousamm777-eng/ZenoShell",
+  "commit": "0ba2f69bc55c1da53d6f8ca02d69458e6e76fe1f",
+  "commitDate": "2026-11-21T18:38:28Z",
+  "release": "1.2.0",
+  "tree": "8b31bd700f1baadf3eb0ed582130669e9b96bdca",
+  "files": [
+    {
+      "path": "quickshell/README.md",
+      "blob": "12b88fc27cdb71ea2b392fda3aa18f038cc550a5",
+      "size": 5675,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/bar/Bar.qml",
+      "blob": "46bf985e8a4333e85974d7c98ab960f854e98675",
+      "size": 16354,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/bar/EdgeReserve.qml",
+      "blob": "255f9df939335ea6d8030132c6debc891258e4a7",
+      "size": 670,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/bar/StylePicker.qml",
+      "blob": "694485567869851f3b7e42b81ddb32c253d2c0df",
+      "size": 12778,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/Batt.qml",
+      "blob": "4b31d79f31ed35164004854cf1d67508b28171b5",
+      "size": 833,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/Dock.qml",
+      "blob": "922f8ab679a4275be0cd278bc005a04cc69c6b13",
+      "size": 6538,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/LookCapsules.qml",
+      "blob": "811575ef81e8b9f257345ca017ba500b819e86c9",
+      "size": 7376,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/LookFloating.qml",
+      "blob": "8e1753c11f3aab1fc1994de9a973f9ae65858777",
+      "size": 5474,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/LookFull.qml",
+      "blob": "f373f5b0def3603c6d21d6b4067a39a2dc0a841a",
+      "size": 5476,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/LookTime.qml",
+      "blob": "f4ba96abdf6bb39635d7b6cddaef879407e7f6ab",
+      "size": 646,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/Net.qml",
+      "blob": "01138c8b2237373895bc88b0a98d109fcc2aea9a",
+      "size": 2202,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/Stat.qml",
+      "blob": "ca51ace404deb35bd6ec555f128b65b2de190a0b",
+      "size": 1700,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/Title.qml",
+      "blob": "52510b4bea67fab58272b3b8f80a6c2f88e7da21",
+      "size": 1214,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/classicbar/Tray.qml",
+      "blob": "a846753c664090cbfbe95fa42ad416cd72407f8d",
+      "size": 3849,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/hello/Hello.qml",
+      "blob": "fd65371870a3ccbc81039280206f2d83682b440c",
+      "size": 9309,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/ipc/ShellIpc.qml",
+      "blob": "6cbf1792e18457823092ef456dffe3b038841aa9",
+      "size": 11155,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/launcher/LauncherIpc.qml",
+      "blob": "90fe32cd598f26f0b214e5cec4b7a6edbd6bb506",
+      "size": 672,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/launcher/search.js",
+      "blob": "c9ec9310c7b14ccedcf96fada79d7e98d84b2855",
+      "size": 11311,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/lock/LockGiant.qml",
+      "blob": "e7814b9e7947181260b95786c08bf0d4c035724b",
+      "size": 4390,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/lock/LockScreen.qml",
+      "blob": "a53b1bc50c56c9edd557a9fdb755ce9fc1af5713",
+      "size": 2204,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/lock/LockTerminal.qml",
+      "blob": "2c7310c18370ed0990dd344c2f4de78b0668441c",
+      "size": 6896,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/lock/LockView.qml",
+      "blob": "fa5a44e51601805a9d234ea3df93f9d51e3e60ac",
+      "size": 13287,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/osd/Osd.qml",
+      "blob": "e68c9994ce8959ee3fee88df1f2fc1dc5991c502",
+      "size": 626,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/osd/OsdBottom.qml",
+      "blob": "6f0cf65c72118b022fc9470480059d3257895ab8",
+      "size": 2133,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/osd/OsdRight.qml",
+      "blob": "5e5fa79c3ac584481479ca714a7ef563a90ef617",
+      "size": 3909,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/osd/OsdSide.qml",
+      "blob": "18bbcfd1b4d2c36139a3baad3b4ae8d1e22a241d",
+      "size": 3191,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/BluetoothPage.qml",
+      "blob": "f16f49e9ec322c8b665fe05621f810a25d712fff",
+      "size": 4912,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/DisplayPage.qml",
+      "blob": "df89320fbb0c7e8684b076168670c76fa67c2d94",
+      "size": 14747,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/MainPage.qml",
+      "blob": "a793868b280dc5cebc6743a93741eb6e7975b468",
+      "size": 12523,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/MonitorsPage.qml",
+      "blob": "f93617de9f54bcb5d48a05956200c8cdcdbc4ba8",
+      "size": 13333,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/PageHeader.qml",
+      "blob": "614e4b89996862833d6d40c76bcb51bc0f0e3051",
+      "size": 892,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/SoundPage.qml",
+      "blob": "c10060a96693f768b3955b8ac97e93e476039ff4",
+      "size": 9503,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/ToolsPage.qml",
+      "blob": "e7772bff9bcb35290d707e47be1476460c84587a",
+      "size": 13926,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pages/WifiPage.qml",
+      "blob": "f55458eaeb095188b5da7d85ed4890289f972142",
+      "size": 9094,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/pam/password.conf",
+      "blob": "7e5d75ae45dba31d4ad9c38539a3b1de905537fe",
+      "size": 26,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/alarm.sh",
+      "blob": "a1c3c169297ac3aeca0b528345432378874cc086",
+      "size": 371,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/apply-live.sh",
+      "blob": "526baa7ef75c5ab9febcf34071e811754fb85fe7",
+      "size": 1468,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/apply-mode.sh",
+      "blob": "42cf15e2be10a29d9e2c7914e8c5c1fd27a485c5",
+      "size": 611,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/apply-wallpaper.sh",
+      "blob": "c109ac7c91f3be3b0d716c6948547054e32866e7",
+      "size": 1022,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/audiofx.sh",
+      "blob": "28dad007d1b71f43e9449e9e6d61024759e10485",
+      "size": 6660,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/blur-backdrop.sh",
+      "blob": "352cb5e633afa8e21ef15303e9c9522d2219782f",
+      "size": 1284,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/capture.sh",
+      "blob": "af427b51593fd1f8b25569189634917da284f609",
+      "size": 7882,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/cava.conf",
+      "blob": "a878197b05ea54efdb0217d3de7c2dd1c78cad07",
+      "size": 256,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/clip-paste.sh",
+      "blob": "436f02073dd4444a6c725159ccafeb089f252d13",
+      "size": 741,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/clip-thumbs.sh",
+      "blob": "4d968e56f35c538ab85669574f0687cd9bf8f819",
+      "size": 265,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/covered.sh",
+      "blob": "383494312c5c8a1cb2788c17e6765cf9b7fed106",
+      "size": 1251,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/launcher.sh",
+      "blob": "9de9ccaba53c8a95bb9e110ba17f196f16ca251d",
+      "size": 938,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/lid-inhibit.sh",
+      "blob": "e85d8f848fdb84828d3ed7407a07bc570996598f",
+      "size": 339,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/live-thumbs.sh",
+      "blob": "7055b5a68ad1d028324e94dca7a26868135ceb23",
+      "size": 1309,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/maptiles.sh",
+      "blob": "ac06a298bdcb10b5decbac73d3307d71d3c906c8",
+      "size": 1153,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/palettes.sh",
+      "blob": "1a2a128d93471f9e138db3cf6e85b62a72a25f38",
+      "size": 973,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/procs.sh",
+      "blob": "b71b6ce35556a5fcdc7a836753d054eea4492e02",
+      "size": 507,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/scripts/profile-photos.sh",
+      "blob": "780e2674339e1d27e7600fb09b6518ce91130f3e",
+      "size": 464,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/pywalfox-watch.sh",
+      "blob": "97669f544e63bb398a93f103df7995ec4f82b3d4",
+      "size": 740,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/restore-wallpaper.sh",
+      "blob": "20c3daa240a35b5143dd02c66fc827e8350aba32",
+      "size": 438,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/sysstats.sh",
+      "blob": "b0e3540c608e9216b869a58ee28bbfff270f269f",
+      "size": 5944,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/scripts/wallpaper-dir.sh",
+      "blob": "c3866f68b9f9a1b1b3c80eb6f9047eac01390912",
+      "size": 827,
+      "mode": "100755"
+    },
+    {
+      "path": "quickshell/services/Apps.qml",
+      "blob": "7989bc12e76acbbefeba692ee5a3957aae057cf7",
+      "size": 5519,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Audio.qml",
+      "blob": "95153b8547b8d94598ed0c1cf96e4f8f9ea50a05",
+      "size": 4219,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/AudioFx.qml",
+      "blob": "fad0045630db6eb275d22428a013f17632923749",
+      "size": 12022,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Auth.qml",
+      "blob": "20629b329766ce48eac2222d3a438892a2196f11",
+      "size": 490,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Battery.qml",
+      "blob": "e54f47b600ff91631f5c500ef5d48f8acca0eb4f",
+      "size": 1576,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Brightness.qml",
+      "blob": "3698a39a14455e5ef13e7fe84b2a7c9e31c25f44",
+      "size": 1871,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Capture.qml",
+      "blob": "bebf3506a059f3eb3c5da3df5ad0536247b73df6",
+      "size": 6389,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Cava.qml",
+      "blob": "8239df9a87b5dd9b8ea852ad4913710da017e6e7",
+      "size": 1324,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Chrono.qml",
+      "blob": "d95833405f5605996e6d3db22d979682899ecb13",
+      "size": 4085,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/ClipHist.qml",
+      "blob": "7503c8c9a06f60a9cf941fc394356dfd5ecb5c81",
+      "size": 3585,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Compositor.qml",
+      "blob": "ae4c278b5ea8aa6dc2fc073fd789d45b72d7ad29",
+      "size": 9652,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Ddc.qml",
+      "blob": "892e87e1facae619ea04275e5caf8e1419e09852",
+      "size": 3635,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Displays.qml",
+      "blob": "e8b9ebaca9550138c374f11d1e44b2949924aabb",
+      "size": 18616,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/GameMode.qml",
+      "blob": "378b545c95508eeec2ebac057cbbad53b109ce23",
+      "size": 1203,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/HelloState.qml",
+      "blob": "e04191c4c3a0f4dfb680b9e073e539bc595f6182",
+      "size": 950,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/KbLayout.qml",
+      "blob": "555d66fbfcae0df809b5798b42c453d35f4b74e8",
+      "size": 6716,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Lid.qml",
+      "blob": "c5470242813ead9542ec465db6540bf2ebd41743",
+      "size": 2516,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/LiveWall.qml",
+      "blob": "bad69cfaad28bb3140ce9ea6509f52b71e16a497",
+      "size": 6098,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Media.qml",
+      "blob": "0bf0977d465eaa49be67a572f17f905ad1087c4a",
+      "size": 2278,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Network.qml",
+      "blob": "38d74c45bdda767e7d3c599065d98e47ddecc707",
+      "size": 6530,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/NightLight.qml",
+      "blob": "af7b53047e6cbd0fcb2f02dce7a68a23f412d3f4",
+      "size": 2522,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Notes.qml",
+      "blob": "721d2926b8314d56038b6c0eb20761f8441bf113",
+      "size": 6349,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/NotifCenter.qml",
+      "blob": "f1649b6e98ec5370cce7ff3526cf9185fd16635e",
+      "size": 3730,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/NotifStore.qml",
+      "blob": "dba4d9e23df20ad206d668098019377b6b85ddb3",
+      "size": 7110,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/OsdState.qml",
+      "blob": "ffe6e1ff34705c92ec3070b0d078f6ddd64a3d79",
+      "size": 1463,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Power.qml",
+      "blob": "dea8b0fe8c116a05b0f9565513a58cf8b156b964",
+      "size": 973,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/PowerSaver.qml",
+      "blob": "36f93b725da8cf3410217d2d676ad180e20ea2e8",
+      "size": 3289,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Profile.qml",
+      "blob": "c2e50ce08374b807159f142d77755998ee473d01",
+      "size": 4455,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Search.qml",
+      "blob": "0da65575f84970910f8b48e87153dc8953a1027b",
+      "size": 8490,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Settings.qml",
+      "blob": "f7f10bcc954b5878be81f85c4e7b2ac048f74da7",
+      "size": 3157,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Style.qml",
+      "blob": "46ce513d68cefd791ef8716f6c40054ec6445fe9",
+      "size": 4596,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/SysStats.qml",
+      "blob": "b2c2bd92b1e1aa28ca727e93b366a119ca284967",
+      "size": 15030,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Toast.qml",
+      "blob": "4ecd8ad0c8a868e843978229393185c65755beb8",
+      "size": 2003,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/UiState.qml",
+      "blob": "12a7b0087457dc73798bb6675df0e3f44ce56c97",
+      "size": 1166,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Weather.qml",
+      "blob": "c214c12422dc9f138ac252e002e45a55b6fe0d91",
+      "size": 10642,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Welcome.qml",
+      "blob": "86e674c1dea586971b447fa82ea132ac9c69647f",
+      "size": 4068,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Windows.qml",
+      "blob": "4a8bc8ff51becf7ffca050b41cca89dc86fd501b",
+      "size": 2113,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/services/Workspaces.qml",
+      "blob": "d497db7dbd2427d26481763469a859b696ab018b",
+      "size": 2202,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/IdleWatcher.qml",
+      "blob": "46b82b7642bf579ce7e19284818eb7f951d32cbe",
+      "size": 893,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageAbout.qml",
+      "blob": "edc2add49c943f7a2dc40b1557e98e3a7e237f1c",
+      "size": 2358,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageAppearance.qml",
+      "blob": "23e2f2bfa9e21a5b2ed6561eae60f5b11d59b651",
+      "size": 3673,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageAudio.qml",
+      "blob": "f594b2f564b027690eec70610b66b964d9cc8218",
+      "size": 200,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageBar.qml",
+      "blob": "581a445667dead24facf560f83821cba9dfd6abd",
+      "size": 943,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageBluetooth.qml",
+      "blob": "1ec91a5a9eb3509b7cf3f8258e82ef5c3f94cde9",
+      "size": 208,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageDisplays.qml",
+      "blob": "eb46c50eeeb6720add3f62249d737cfabcaa9d7d",
+      "size": 1451,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageKeys.qml",
+      "blob": "e95935fafad1ffe5341af3d1aea7435f8754b9cd",
+      "size": 2577,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageNetwork.qml",
+      "blob": "002c25c13dca6212f5b9eb0d0111da8f7d41a1b4",
+      "size": 198,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageNotifications.qml",
+      "blob": "b9991284cbe82ca06a9af0876b384947dc4fd7a1",
+      "size": 4006,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PagePower.qml",
+      "blob": "4174f10e68820c5ef416fe1de33654f766332e45",
+      "size": 2022,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageProfile.qml",
+      "blob": "5245606b2c09570def6aef7c29ed5b38eefce344",
+      "size": 2811,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageWallpaper.qml",
+      "blob": "d05d02039e31fb336982c1472d30cef8f4d88ba0",
+      "size": 3862,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PageWeather.qml",
+      "blob": "3839cedb0dd86b2a2877d63a501c16d8aac3ca85",
+      "size": 4422,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PhotoPicker.qml",
+      "blob": "d4a64bdadcb1f18ff5cf294043d6e99dc970915d",
+      "size": 2265,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/PosGrid.qml",
+      "blob": "330bbae7ea40d0f3740083fdcf275401a8f66284",
+      "size": 1230,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/SButton.qml",
+      "blob": "d57902f2bf744f34a0ae6664eb0f806d5679f0f6",
+      "size": 896,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/SChoice.qml",
+      "blob": "02e8c3be8502a51e76bc018d43c9d0a53925adef",
+      "size": 1640,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/SPage.qml",
+      "blob": "4095f1e59a947b00b474dad63fdfbafbc057252a",
+      "size": 1283,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/SRow.qml",
+      "blob": "209aa8e02b8a40b814c6171e3745f67fa34f9719",
+      "size": 1519,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/SSection.qml",
+      "blob": "3c006295583ca6471b884df0089f36d78c105049",
+      "size": 912,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/STextField.qml",
+      "blob": "3bd70053c62184c7713f8302c4e9dce55c132856",
+      "size": 1278,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/settings/SettingsWindow.qml",
+      "blob": "38e5e7313709f65d97c3fd0f8ec6e89419ad34f1",
+      "size": 7369,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/shell.qml",
+      "blob": "9f8e85f93ec28d8954f4e81cd088ec373956fb05",
+      "size": 833,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/sysmon/Graph.qml",
+      "blob": "dd293b11b74ac3456135f735e52d8f8a4456554f",
+      "size": 2794,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/sysmon/MonitorView.qml",
+      "blob": "87a9c51353486cfaca30f4f45f4da1f32207c905",
+      "size": 31362,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/sysmon/Ring.qml",
+      "blob": "28876ed3848acf61d52ac5f29ca6773e69811402",
+      "size": 2209,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/sysmon/SysPill.qml",
+      "blob": "be959b00bc0aefaae5e031e3378ff25da39a88a0",
+      "size": 12457,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/theme/Appearance.qml",
+      "blob": "543f51c669266bc14da01054f986af2eadfcc0cd",
+      "size": 3360,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/theme/Theme.qml",
+      "blob": "c25ee4f4d03ca31b56c3946a7f168f28f782f08f",
+      "size": 4062,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/theme/themes.js",
+      "blob": "73040930d4be2bd3b1b19952543ff5ee1000fd99",
+      "size": 7792,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/wallpaper/LiveWallpaper.qml",
+      "blob": "64e9c58b30886f663e60e858aabdf7b8500a2f8c",
+      "size": 2301,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/wallpaper/VideoLayer.qml",
+      "blob": "35650a6ee6719bdbc712298881724d3c99d8fa0b",
+      "size": 1639,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/wallpaper/WallpaperPicker.qml",
+      "blob": "a419475f394019452c0c077c2916367a0ef71657",
+      "size": 20428,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/weather/CitySearch.qml",
+      "blob": "5161c2b5142f8f3de30e0a9b56227b02ae82ce83",
+      "size": 3642,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/weather/MapView.qml",
+      "blob": "bc836184af28cfabf4e28718a10ce77660e4520a",
+      "size": 16837,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/weather/WeatherWindow.qml",
+      "blob": "670978701163e49d49541a6acd42243e85e270d0",
+      "size": 28821,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/weather/WxIcon.qml",
+      "blob": "26433087195c688b47b13c8f79fe053b9e1115b7",
+      "size": 6864,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/weather/wx.js",
+      "blob": "d2e4bbd7f3dc47e8f69aa8b8f419f4807afee908",
+      "size": 11745,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/StyleThumb.qml",
+      "blob": "a992d233be09fd0e4a2b970c0a45c31309deeb83",
+      "size": 4288,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStep.qml",
+      "blob": "d3775a80d77974cef0f3512c209ce61041c7d3c3",
+      "size": 991,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepBasics.qml",
+      "blob": "be18ee627acb4015f3ecda10856502a23e776f55",
+      "size": 2103,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepColors.qml",
+      "blob": "313d05779980989c3e2c73cf6fa68cc5278d2c9b",
+      "size": 3300,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepConnect.qml",
+      "blob": "c8de00bcdcfd10200fd7eddbb5dbc50d98aa3692",
+      "size": 1009,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepDone.qml",
+      "blob": "70b9d8979526e8f14e7bd6a322dacf060bc2ecc6",
+      "size": 1744,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepHello.qml",
+      "blob": "1aea9c5806eadd095bce7783f9d31e14b688d71b",
+      "size": 3772,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepHow.qml",
+      "blob": "23d546f656f7ca75925c9244cadbf044533bacaf",
+      "size": 5566,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepKeys.qml",
+      "blob": "3538b035fdcd49c60c0ac3ce0780fe284b695d06",
+      "size": 8050,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepScreens.qml",
+      "blob": "cb0fc3d3a6eb46d836716b56d902a359f5644733",
+      "size": 994,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WStepStyle.qml",
+      "blob": "642a473681fa326b0ec4b100071134a681d27421",
+      "size": 2155,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/welcome/WelcomeWindow.qml",
+      "blob": "3df31027b7b6de8ea12bfcf48bfafe5ad72b2415",
+      "size": 9608,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/AttachedShape.qml",
+      "blob": "12c3bbdad343300a2da6ffa992bd4a110dd29d00",
+      "size": 2176,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/AttachedShapeSide.qml",
+      "blob": "2ade91600e0117c4a0ba31535da601a3fc7a5319",
+      "size": 2735,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/AuthView.qml",
+      "blob": "7edbc66eef6b7590db6b58feb11c5159cf9f4411",
+      "size": 5872,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/BatteryIcon.qml",
+      "blob": "e69c9e39d4c0d1910ca5adfb5d894fd8fc919510",
+      "size": 1943,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/CalendarPanel.qml",
+      "blob": "cdad8ebd04243d44bb6806b92e3f7f935bae5ff3",
+      "size": 2531,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/CaptureView.qml",
+      "blob": "08bbf13940df2e01989665b2fff331da65233fef",
+      "size": 4710,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Chip.qml",
+      "blob": "3ff58bac7c3689b3a18de4e9673e20aec5b38be8",
+      "size": 1201,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ClipCard.qml",
+      "blob": "b5193b18dd332efd68be482b1a0f4fdf4332d666",
+      "size": 4548,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Clock.qml",
+      "blob": "3c524436f61258ee03bc6393e5a0d45d9b695cc4",
+      "size": 18636,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ControlCircle.qml",
+      "blob": "f0d52c2fdd16671525cd48f19f39399a3b46ca77",
+      "size": 698,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ControlIsland.qml",
+      "blob": "1999507b2af576d53d101787e583a0d23f0768db",
+      "size": 11938,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ControlTile.qml",
+      "blob": "37bc16d0b499af6a267b1037690b7a199669ff79",
+      "size": 1724,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/DashIsland.qml",
+      "blob": "056801e375eeaee25ac623d10696d7c88a6c88e9",
+      "size": 36930,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/DashPage.qml",
+      "blob": "f8dd3e4b515af67f0f3b52958e04e6feeddfe203",
+      "size": 21211,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/DayNotes.qml",
+      "blob": "92145b81a0d0f0072407189ed5f992f7d0261b11",
+      "size": 11434,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/DayView.qml",
+      "blob": "91ae3f7d38d56a0c18bff7b7213a77d4a33e3c2f",
+      "size": 12566,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/EqCurve.qml",
+      "blob": "832ea7ba4e0a224f235483407699b6dafd58380d",
+      "size": 6643,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/EqKnobs.qml",
+      "blob": "4d14319ab55ebb4e9ccb9bed27b819b28ffce1cd",
+      "size": 10079,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/EqPanel.qml",
+      "blob": "33827c88041fed13fa518d30e80059b00463deaf",
+      "size": 5810,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/EqPresets.qml",
+      "blob": "7d6e1668c036292a0a5ae32b313b0ffb117c44b4",
+      "size": 2195,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Glyph.qml",
+      "blob": "0f38110be32c78ce60ba42167daa2d03284cc3f7",
+      "size": 12286,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Identify.qml",
+      "blob": "2e6bb0ab21b25947211166c64fde2839303135b7",
+      "size": 1909,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/LauncherView.qml",
+      "blob": "38e80d0bdd8d6ca817d2b40f203e899054e0a31b",
+      "size": 11809,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Lazy.qml",
+      "blob": "7782a251f69f2b4591675d0b65a85ccb6285f85c",
+      "size": 1245,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ListRow.qml",
+      "blob": "b1e2d48d1e26f9b5847c19cb69ef983fe7a77812",
+      "size": 2501,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MediaButton.qml",
+      "blob": "9c44089e810d3702cc6f07f89a0c22c3d2d8cf4b",
+      "size": 2295,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MediaIsland.qml",
+      "blob": "d35f283043f8e7e32510699fc17da28d66f76fa5",
+      "size": 13085,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MixSlider.qml",
+      "blob": "e9f6b14d09cf721eaced7c0e1a6a57fe4123c247",
+      "size": 1766,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MonitorCard.qml",
+      "blob": "c8bb7f012c13323b5286b9e5dc56f39005d09512",
+      "size": 5743,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MonitorsDash.qml",
+      "blob": "82f81fbdcdc9339ec94e6486eb5708986be59b04",
+      "size": 8143,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MonthGrid.qml",
+      "blob": "209b30171f4f29c860700d34ef0df9d76e982a36",
+      "size": 3295,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MusicPanel.qml",
+      "blob": "10df906636148398916536a92c9df9a97cb7d839",
+      "size": 6203,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/MusicStrip.qml",
+      "blob": "08f48342ba0c87c1540673ec7be0bfc98aa44373",
+      "size": 2853,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/NameView.qml",
+      "blob": "1819e13220910c092f1fac17564efddb5b1d834e",
+      "size": 4080,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/NavButton.qml",
+      "blob": "7b57aef02f3957e83e2f744f6f6842b5453db90b",
+      "size": 659,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/NookView.qml",
+      "blob": "f42ca5dd36a530e89d80cd928cf9dfa1bc51b7c3",
+      "size": 10966,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/NotifPanel.qml",
+      "blob": "0bd95ea3d2d35ddff3f97def1443503f6de01c22",
+      "size": 19225,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Popouts.qml",
+      "blob": "9e910b39a18767913e393cb0fb436e3d554bdf0b",
+      "size": 20651,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/PowerView.qml",
+      "blob": "7b4c358535721dee1b0b81671998369da8da5c9e",
+      "size": 4986,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/QuickPanel.qml",
+      "blob": "7cce899a061c393c2ffb8b9873bace01e101ff9b",
+      "size": 5472,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/RailButton.qml",
+      "blob": "81a8336de2a00b3608c7ea61076d0419e6f6872b",
+      "size": 1584,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/RecordView.qml",
+      "blob": "7f42e23de1ad83be00efdfbae6d808dd803bb58d",
+      "size": 13945,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ScreenFrame.qml",
+      "blob": "ad9c72c6c9d376681b9791b1008da24a71242985",
+      "size": 1917,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/SideRail.qml",
+      "blob": "69e7aa5943c09ba704902e0111941eae608cb94c",
+      "size": 14290,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/SliderBar.qml",
+      "blob": "74028f86b2b294ece9a75cf8a43240949d698bc8",
+      "size": 2150,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Spectrum.qml",
+      "blob": "16e185a24a12d9d1777321fb704ed771f4a592d3",
+      "size": 1625,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ThemeView.qml",
+      "blob": "fc4d7d48266a9bb7a17ab8de6683bc8da756aaf3",
+      "size": 10105,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ToastView.qml",
+      "blob": "bda109a7f41dbda66186830217a95c764f4d728b",
+      "size": 2979,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/Toggle.qml",
+      "blob": "2d0e639ceec755dc1826dbce88445f70f032ec11",
+      "size": 710,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/ToolsDash.qml",
+      "blob": "7392b1345830d42efe9056f342b0445edeb0731b",
+      "size": 8885,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/VariantView.qml",
+      "blob": "4ba6a9fa74d5a9c6850859718259ae989a9f5f9f",
+      "size": 12266,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/WeekStrip.qml",
+      "blob": "f081049a576596743efaac73257153a04411da4c",
+      "size": 2563,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/WifiRing.qml",
+      "blob": "2db3ca3e107f209c5a92c5e9816e21826442ef44",
+      "size": 1542,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/WorkspaceDots.qml",
+      "blob": "aee04e940d231844c6d3e8b32046abbe0d766e76",
+      "size": 5925,
+      "mode": "100644"
+    },
+    {
+      "path": "quickshell/widgets/WorkspacesView.qml",
+      "blob": "8a18a9f470ff74da00c223b5416341b2323b3554",
+      "size": 3090,
+      "mode": "100644"
+    }
+  ]
+}
