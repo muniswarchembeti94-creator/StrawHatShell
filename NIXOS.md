@@ -157,15 +157,15 @@ After NixOS is installed and you are logged into the Niri Wayland session:
 
 ```sh
 mkdir -p ~/.config
-git clone <REPOSITORY-URL> ~/.config/strawhat
-qs -c ~/.config/strawhat
+git clone https://github.com/muniswarchembeti94-creator/StrawHatShell.git ~/.config/strawhat
+qs -p ~/.config/strawhat
 ```
 
-Replace `<REPOSITORY-URL>` with the repository's clone URL. If the directory
-already exists, keep or move it before cloning; Git requires the destination
-directory to be absent or empty. Run `qs -c ~/.config/strawhat` from a terminal
-first so startup messages are visible. The command uses the repository
-directory as the Quickshell config root.
+If the directory already exists, keep or move it before cloning; Git requires the destination
+directory to be absent or empty. Run `qs -p ~/.config/strawhat` from a terminal
+first so startup messages are visible. The `-p` option selects a configuration
+path, and the command uses the repository directory as the Quickshell config
+root.
 
 The repository includes the shell source and defaults, but not personal
 wallpapers or runtime state stored under `~/.local/state/quickshell` and
@@ -180,27 +180,51 @@ The `spawn-at-startup` command starts the existing Quickshell configuration
 after Niri opens the Wayland session:
 
 ```kdl
-spawn-at-startup "qs" "-c" "/home/alex/.config/strawhat"
-
-binds {
-    Mod+Space { spawn "qs" "ipc" "call" "launcher" "toggle"; }
-    Mod+Shift+E { spawn "qs" "ipc" "call" "power" "toggle"; }
-    Mod+Shift+D { spawn "qs" "ipc" "call" "dashboard" "toggle"; }
-}
+spawn-at-startup "sh" "-lc" "exec qs -p \"$HOME/.config/strawhat\""
 ```
 
-Replace `/home/alex` with your actual home path. Keep any existing bindings
-and merge these entries into the current `binds` block rather than adding a
-second one. Restart or reload Niri after editing. The optional Pywalfox watcher
+Keep existing startup commands. Restart or reload Niri after editing. The optional Pywalfox watcher
 also expects `pywalfox` and `inotifywait` on `PATH`; use the Pywalfox native
 messaging package or installation method supported by your browser and NixOS
 channel if you want browser palette updates.
 
-The `launcher` and `power` IPC targets are provided by the shell. The dashboard
-target selects and opens the dashboard layout; it does not remove either
-existing bar layout. The horizontal and vertical layouts remain selectable
-from the shell's style controls, and their saved value remains in
-`bar-style.conf`.
+The `launcher`, `power`, and `dashboard` IPC targets are provided by the shell.
+The dashboard target selects and opens the dashboard layout; the horizontal
+and vertical layouts remain selectable from the shell's style controls, and
+their saved value remains in `bar-style.conf`.
+
+## StrawHatShell Niri keybindings
+
+[`niri/config.kdl`](niri/config.kdl) is the exported active configuration;
+[`niri/strawhat-binds.kdl`](niri/strawhat-binds.kdl) and
+[`niri/strawhat-style.kdl`](niri/strawhat-style.kdl) are the included files.
+The config was generalized to avoid publishing a home-directory username. The
+binding file preserves the shortcuts from the active Niri configuration. It includes
+`Mod+T` (Ghostty), `Mod+Return` (Kitty), `Mod+Space` (StrawHat launcher),
+`Mod+E` (Files), and the remaining app, window, focus, move, workspace, audio,
+brightness, and screenshot shortcuts.
+
+To install the included keybindings and style without overwriting existing
+Niri files, copy them under new names:
+
+```sh
+mkdir -p ~/.config/niri
+cp ~/.config/strawhat/niri/strawhat-binds.kdl ~/.config/niri/strawhat-repo-binds.kdl
+cp ~/.config/strawhat/niri/strawhat-style.kdl ~/.config/niri/strawhat-repo-style.kdl
+```
+
+Then add these lines to `~/.config/niri/config.kdl`:
+
+```kdl
+include "strawhat-repo-binds.kdl"
+include "strawhat-repo-style.kdl"
+```
+
+If the current config already includes these settings or defines any of these
+shortcuts, review and merge them so each shortcut is defined once. Treat
+`niri/config.kdl` as a reference; do not copy it over your active config or
+replace other personal settings. Validate with `niri validate` before
+reloading Niri.
 
 ## Notes
 
@@ -210,6 +234,4 @@ from the shell's style controls, and their saved value remains in
   typical on NixOS for system packages. If a script reports a missing command,
   check the package is installed and that Niri inherited the updated session
   environment.
-- This guide does not alter or replace Fedora documentation, existing
-  configurations, layout implementations, or the preserved upstream material
-  under `zenoshell/`.
+- Fedora setup is documented in [`FEDORA.md`](FEDORA.md).

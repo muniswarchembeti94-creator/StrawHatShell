@@ -28,9 +28,9 @@ The exact tool set depends on enabled panels and hardware. Brightness controls
 need a supported backlight device; audio and Bluetooth controls need their
 respective services running.
 
-For a NixOS package list, service setup, and Niri startup example, see
-[`NIXOS.md`](NIXOS.md). The instructions below remain the general Linux and
-project notes; use the package names for your distribution.
+Install details and package lists are available in [`NIXOS.md`](NIXOS.md) and
+[`FEDORA.md`](FEDORA.md). Both guides explain how to install the Niri files
+without replacing an existing Niri configuration.
 
 ## Install on NixOS
 
@@ -41,7 +41,7 @@ project notes; use the package names for your distribution.
 
    ```sh
    mkdir -p ~/.config
-   git clone <REPOSITORY-URL> ~/.config/strawhat
+   git clone https://github.com/muniswarchembeti94-creator/StrawHatShell.git ~/.config/strawhat
    ```
 
    If `~/.config/strawhat` already exists, move or back it up first; `git clone`
@@ -49,36 +49,55 @@ project notes; use the package names for your distribution.
 3. Start it from a terminal to inspect startup messages:
 
    ```sh
-   qs -c ~/.config/strawhat
+   qs -p ~/.config/strawhat
    ```
 
-   If your Quickshell package provides a differently named executable, use the
-   command documented by that package.
-4. After it starts correctly, add the Niri startup binding below. Log out and
-   back in, or reload Niri, to apply it.
+   `-p` selects a configuration path. If your Quickshell package provides a
+   differently named executable, use the command documented by that package.
+4. After it starts correctly, add the Niri startup command below. For the
+   preserved Niri shortcuts, follow the keybinding section in [`NIXOS.md`](NIXOS.md)
+   or [`FEDORA.md`](FEDORA.md). Log out and back in, or reload Niri, to apply
+   the changes.
 
 The clone restores the shell source and its defaults. User state under
 `~/.local/state/quickshell`, caches, local wallpapers, and machine-specific
 Niri settings are intentionally not included; configure those on the new
 system. Set a wallpaper from the shell's wallpaper controls after installation.
 
+## Install on Fedora
+
+On Fedora Workstation, install Niri, Quickshell, and StrawHatShell's core
+utilities, then clone and launch the shell:
+
+```sh
+sudo dnf upgrade --refresh
+sudo dnf install niri quickshell kitty brightnessctl NetworkManager bluez \
+  pipewire wireplumber playerctl wl-clipboard cliphist libnotify cava jq curl \
+  util-linux procps-ng xdg-utils xdg-user-dirs python3 python3-pillow \
+  python3-dbus python3-gobject
+mkdir -p ~/.config
+git clone https://github.com/muniswarchembeti94-creator/StrawHatShell.git ~/.config/strawhat
+qs -p ~/.config/strawhat
+```
+
+Log into the Niri session before launching the shell. For optional tools,
+services, Fedora Atomic desktops, Niri startup, and Niri file installation,
+follow [`FEDORA.md`](FEDORA.md).
+
 ## Niri integration
 
 Add this to `~/.config/niri/config.kdl` (or the file included by it):
 
 ```kdl
-spawn-at-startup "sh" "-lc" "exec qs -c \"$HOME/.config/strawhat\""
-
-binds {
-    Mod+Space { spawn "qs" "ipc" "call" "launcher" "toggle"; }
-    Mod+Shift+E { spawn "qs" "ipc" "call" "power" "toggle"; }
-}
+spawn-at-startup "sh" "-lc" "exec qs -p \"$HOME/.config/strawhat\""
 ```
 
-The shell also provides a `dashboard toggle` IPC target and supports shell
-actions through Niri. Use `qs ipc` to inspect available IPC targets on your
-installed Quickshell version. Existing Niri keybindings can call those targets
-or be left unchanged.
+The [`niri/`](niri/) directory contains the exported Niri configuration,
+keybindings, and style include. It preserves shortcuts including `Mod+T`,
+`Mod+Return`, `Mod+E`, and `Mod+Space`. Do not copy `niri/config.kdl` over an
+existing config. The platform guides show how to copy the include files under
+new names and add their includes to your existing config. Use
+`qs -p ~/.config/strawhat ipc` to inspect available Quickshell targets.
 
 ## Project notes
 
